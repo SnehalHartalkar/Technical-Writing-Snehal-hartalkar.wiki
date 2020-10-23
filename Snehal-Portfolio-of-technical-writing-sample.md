@@ -1,4 +1,8 @@
 Welcome to the Technical-Writing-Snehal-hartalkar wiki!
+# Table of Contents 
+1. [Technical writing with Github](#Technical-writing-with-github) 
+2. [Sample work](#sample-work)
+
 # Technical writing with Github
 ## Sample work
  | Serial No | Name | Mail ID | 
